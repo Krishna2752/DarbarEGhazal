@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sangeet Mahal Radio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Yatra+One&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-light: #f3e5ab;
+      --deep-red: #4a0e17;
+      --dark-bg: rgba(15, 7, 5, 0.75);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Cinzel', serif;
+      color: var(--gold-light);
+      background: url('darbar.png') center center / cover no-repeat fixed;
+      overflow-x: hidden;
+      padding: 2rem;
+    }
+
+    .page-shell {
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    /* Decorative Mughal Frame Border */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 10px; bottom: 10px; left: 10px; right: 10px;
+      border: 2px solid var(--gold);
+      outline: 1px dashed var(--gold);
+      outline-offset: -6px;
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    /* Header / Title */
+    header {
+      text-align: center;
+      margin-top: 1rem;
+      z-index: 2;
+    }
+
+    h1 {
+      font-family: 'Yatra One', cursive, 'Cinzel', serif;
+      font-size: 3.5rem;
+      color: var(--gold);
+      text-shadow: 0 0 15px rgba(212, 175, 55, 0.6), 2px 2px 4px #000;
+      letter-spacing: 2px;
+    }
+
+    p.subtitle {
+      font-size: 1rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #e0d0b0;
+      margin-top: 0.5rem;
+    }
+
+    /* Spotify Embedded Player Container */
+    .player-container {
+      width: 100%;
+      max-width: 700px;
+      background: rgba(20, 10, 8, 0.85);
+      border: 2px solid var(--gold);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.8), inset 0 0 15px rgba(212, 175, 55, 0.2);
+      z-index: 2;
+    }
+
+    iframe {
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Custom Radio Dial / Controls */
+    .radio-dial {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      background: radial-gradient(circle, #2a140e 0%, #0f0604 100%);
+      border: 1px solid var(--gold);
+      border-radius: 50px;
+      padding: 0.8rem 2rem;
+    }
+
+    .dial-btn {
+      background: transparent;
+      border: 2px solid var(--gold);
+      color: var(--gold);
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+    }
+
+    .dial-btn:hover {
+      background: var(--gold);
+      color: var(--deep-red);
+      box-shadow: 0 0 15px var(--gold);
+      transform: scale(1.05);
+    }
+
+    .dial-btn.play {
+      width: 65px;
+      height: 65px;
+      font-size: 1.5rem;
+    }
+
+    /* Ornamental Footer motif */
+    footer {
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      color: var(--gold);
+      z-index: 2;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-shell">
+    <!-- <header>
+      <h1>Sangeet Mahal</h1>
+      <p class="subtitle">Mehfil-e-Ghazal Radio</p>
+    </header> -->
+
+    <div style="flex: 1;"></div>
+
+    <div class="player-container">
+      <!-- Spotify Ghazal Radio / Playlist Embed -->
+      <iframe 
+        style="border-radius:12px" 
+        src="https://open.spotify.com/embed/playlist/0lSpCbGFj6qMTZFbq8Q3dk?utm_source=generator&theme=0"
+        width="100%" 
+        height="152" 
+        frameBorder="0" 
+        allowfullscreen="" 
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <footer>
+      ✦ Royal Ghazal Broadcast ✦
+    </footer>
+  </div>
+
+</body>
+</html>
